@@ -1,0 +1,29 @@
+html, body { margin: 0; padding: 0; }
+body { line-height: 1.62; font-size: 1em; padding: 0; text-align: left; -webkit-text-size-adjust: 100%; }
+h1, h2, h3 { color: inherit; font-family: inherit; page-break-after: avoid; break-after: avoid; }
+h1 { font-size: 1.44em; line-height: 1.32; margin: 0.42em 0 0.22em; }
+h2 { font-size: 1.12em; line-height: 1.38; margin: 0.72em 0 0.20em; }
+h3 { font-size: 1em; line-height: 1.40; margin: 0.50em 0 0.16em; }
+p { margin: 0.28em 0; }
+a { color: inherit; text-decoration: underline; text-underline-offset: 0.10em; }
+.list-item { display: block; margin: 0.24em 0; padding: 0; text-indent: 0; }
+.list-marker { font-weight: 700; margin-right: 0.24em; }
+.plain-code { margin: 0.34em 0 0.52em; padding: 0; font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 0.90em; line-height: 1.43; text-align: left; }
+.pl { display: block; margin: 0; padding: 0; white-space: pre-wrap; word-break: normal; overflow-wrap: break-word; }
+.pl.blank { min-height: 0.35em; }
+.i0 { padding-left: 0; } .i1 { padding-left: 0.48em; } .i2 { padding-left: 0.96em; } .i3 { padding-left: 1.44em; } .i4 { padding-left: 1.92em; } .i5 { padding-left: 2.40em; } .i6 { padding-left: 2.88em; } .i7 { padding-left: 3.36em; } .i8 { padding-left: 3.84em; }
+.inline-code { font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace; font-size: 0.94em; }
+.code-image-group { margin: 0.34em 0 0.52em; padding: 0; }
+.code-image-group img { display: block; width: auto; max-width: 100%; height: auto; margin: 0.14em auto; padding: 0; border: 0; }
+blockquote { margin: 0.42em 0; padding: 0; border: 0; font-style: italic; }
+figure { margin: 0.62em 0; padding: 0; border: 0; }
+figure img, img.original-image { display: block; width: auto; max-width: 100%; height: auto; margin: 0 auto; padding: 0; border: 0; }
+figcaption { margin-top: 0.24em; font-size: 0.82em; line-height: 1.42; opacity: 0.76; }
+table { width: 100%; border-collapse: collapse; margin: 0.55em 0; font-size: 0.90em; }
+th, td { border-top: 1px solid currentColor; border-bottom: 1px solid currentColor; padding: 0.32em 0.22em; vertical-align: top; text-align: left; }
+.record { margin: 0.48em 0; padding: 0; } .record p { margin: 0.18em 0; }
+.math { margin: 0.36em 0; text-align: center; }
+.formula-image { margin: 0.42em 0; text-align: center; }
+.formula-image img { display: block; width: auto; max-width: 100%; height: auto; margin: 0 auto; border: 0; }
+hr { border: 0; border-top: 1px solid currentColor; margin: 0.75em 0; }
+nav ol { padding-left: 0; margin-left: 0; list-style-position: inside; }

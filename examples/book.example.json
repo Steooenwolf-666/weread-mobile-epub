@@ -1,0 +1,20 @@
+{
+  "title": "微信读书移动排版示例",
+  "subtitle": "用于验证 Skill 生成器",
+  "author": "Example",
+  "language": "zh-CN",
+  "chapters": [
+    {
+      "title": "1 一个真实章节",
+      "blocks": [
+        {"type": "paragraph", "text": "这是一段普通正文。链接使用 [OpenAI](https://openai.com) 的真实超链接，但不由文档强制指定蓝色。"},
+        {"type": "list", "ordered": true, "items": ["列表正文顶格显示。", "换行时也不制造大幅左缩进。"]},
+        {"type": "heading", "level": 2, "text": "1.1 短代码"},
+        {"type": "code", "language": "python", "text": "def add(a, b):\n    return a + b"},
+        {"type": "heading", "level": 2, "text": "1.2 复杂公式"},
+        {"type": "formula", "latex": "\\mathcal{L}_{KD}=\\sum_{t=1}^{T}D_{KL}\\left(\\pi_\\theta(\\cdot|s_t)\\Vert\\pi_{teacher}(\\cdot|s_t)\\right)", "alt": "知识蒸馏损失函数"},
+        {"type": "table", "headers": ["模型", "准确率", "延迟"], "rows": [["A", "91.2%", "30 ms"], ["B", "93.4%", "82 ms"]]}
+      ]
+    }
+  ]
+}
