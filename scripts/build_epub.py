@@ -2,14 +2,11 @@
 from __future__ import annotations
 import argparse, html, json, re, shutil, sys, tempfile, uuid, zipfile
 from pathlib import Path
-from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 CSS_PATH = ROOT / "references" / "BASE_STYLE.css"
 sys.path.insert(0, str(HERE))
-from render_code_image import render as render_code_images
-from render_formula_png import render_formula
 
 def esc(s):
     return html.escape(str(s), quote=False)
@@ -71,6 +68,8 @@ class Builder:
         ext = src.suffix.lower()
         self.asset_counter += 1
         if ext == ".webp":
+            from PIL import Image
+
             name = f"asset_{self.asset_counter:04d}.png"
             dst = self.images / name
             Image.open(src).convert("RGB").save(dst, "PNG")
@@ -107,6 +106,8 @@ class Builder:
         if typ == "code":
             code = block["text"]
             if should_image_code(code, block.get("image")):
+                from render_code_image import render as render_code_images
+
                 stem = f"code_c{ci:03d}_b{bi:03d}"
                 paths = render_code_images(code, self.images, stem)
                 tags = []
@@ -126,6 +127,8 @@ class Builder:
         if typ == "formula":
             if block.get("plain"):
                 return f'<p class="math">{esc(block["plain"])}</p>'
+            from render_formula_png import render_formula
+
             name = f"formula_c{ci:03d}_b{bi:03d}.png"
             path = self.images / name
             render_formula(block["latex"], path)
