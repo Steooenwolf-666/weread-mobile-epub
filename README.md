@@ -1,6 +1,6 @@
 # WeRead Mobile EPUB
 
-把技术资料、学习笔记和长文整理成一份文稿，再导出为 **EPUB、PDF 或 Markdown**，供阅读或编辑软件导入。EPUB 排版针对微信读书手机端优化。
+把技术资料、学习笔记和长文整理成一份文稿，再导出为 **EPUB、PDF 或 Markdown**。项目面向微信读书导入，EPUB 排版针对手机端优化。
 
 ## 安装
 
@@ -20,19 +20,13 @@ git clone https://github.com/Steooenwolf-666/weread-mobile-epub.git .agents/skil
 
 安装后打开新会话。Codex 已进行实际调用验证，Claude Code 和 Cursor 的安装方式按各自的技能发现规则提供。
 
-## 使用与导入
+## 使用与导入微信读书
 
 调用技能并提供源资料。可读取文本、Markdown、HTML、DOCX、EPUB、PDF 和图片，取决于资料是否有可用文本和结构。扫描件在需要时做 OCR，并核对识别结果。
 
-未指定输出格式时，技能会先请你选择 EPUB、PDF 或 Markdown，可以多选。选定后按同一文稿整理流程处理源内容，到导出环节再应用各格式的排版规则。交付文件后，在目标软件中执行导入或打开。
+未指定输出格式时，技能会先请你选择 EPUB、PDF 或 Markdown，可以多选。三种格式共用同一份整理后的文稿，在导出时分别排版。
 
-| 输出 | 适合 | 导入或打开 |
-| --- | --- | --- |
-| EPUB | 可重排图书，可随阅读器调整字号 | 在微信读书中导入本地 `.epub`，或用 [calibre](https://manual.calibre-ebook.com/en/gui.html) 的「添加书籍」加入书库 |
-| PDF | 需要保留固定页面、书签和选中文本 | 用 PDF 阅读器打开，或用 [Apple Books（Mac）](https://support.apple.com/guide/books/import-books-audiobooks-or-pdfs-ibkseed72068/mac) 的「文件 → 导入」加入书库 |
-| Markdown | 需要继续编辑正文、链接、代码或公式 | 将 `.md` 文件及其配套资源一起放入 [Obsidian](https://help.obsidian.md/import/markdown) 的库，保留相对目录结构 |
-
-本项目的文件校验覆盖 EPUB 包和目录、PDF 页面与书签、Markdown 结构与资源。上表列出软件的导入方式，特定软件版本的实际显示与跳转需要在目标设备上检查。
+导入微信读书时，推荐选择 **EPUB**。生成后可通过[微信读书网页版](https://weread.qq.com/)的「传书到手机」导入，再从手机书架打开。**PDF** 用于保留固定版式，**Markdown** 用于保留可编辑原稿。两者能否导入，以所用微信读书入口显示的支持格式为准。
 
 ## 按需安装导出工具
 

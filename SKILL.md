@@ -1,7 +1,7 @@
 ---
 name: weread-mobile-epub
 license: MIT
-description: 将文本、Markdown、HTML、EPUB、PDF、DOCX、图片或混合资料统一整理，再导出 EPUB、PDF 或 Markdown，供目标阅读或编辑软件导入。EPUB 针对微信读书手机端优化。首轮回复请用户选择输出格式，已明确指定格式时直接执行。
+description: 将文本、Markdown、HTML、EPUB、PDF、DOCX、图片或混合资料统一整理，再导出 EPUB、PDF 或 Markdown。面向微信读书导入，优先推荐适配手机阅读的 EPUB。首轮回复请用户选择输出格式，已明确指定格式时直接执行。
 ---
 
 # WeRead Mobile EPUB
@@ -45,11 +45,9 @@ description: 将文本、Markdown、HTML、EPUB、PDF、DOCX、图片或混合�
 - **PDF**：按 `references/PDF_MARKDOWN.md` 生成并检查固定页面、中文字形、公式、图片、链接与分页。
 - **Markdown**：按 `references/PDF_MARKDOWN.md` 输出 UTF-8 文本，检查结构、链接和配套资源。
 
-## 交付供导入的文件
+## 交付供微信读书导入的文件
 
-交付已选格式的文件及必要资源，给出适用的导入或打开方式。EPUB 通常加入电子书库，PDF 可直接打开或加入支持 PDF 的书库，Markdown 文件与配套资源可一并放入编辑软件的库。README 有具体软件示例。
-
-用户指定目标软件时，按该软件的格式与语法能力检查导出文件。有条件时在目标软件验收，交付时分别说明实际完成的文件校验和软件导入验证。
+交付已选格式的文件及必要资源。为了在微信读书手机端阅读，优先推荐 EPUB，并说明可通过网页版的「传书到手机」导入。用户选择 PDF 或 Markdown 时，按所选格式导出，微信读书导入能力以所用入口为准。交付时分别说明文件校验和实际导入的结果。
 
 ## EPUB 工作流
 
@@ -239,5 +237,3 @@ python scripts/validate_epub.py output.epub
 - 复杂公式图片
 - 简单表格
 - 连续阅读时是否存在异常大空白
-
-为其他阅读器导出时，在用户指定的阅读器检查同类内容。
